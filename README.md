@@ -1,13 +1,31 @@
 # DevOps Lab Portfolio
 
-A hands-on DevOps and CI/CD portfolio project demonstrating containerized Python/Flask application delivery using **Docker**, **Jenkins**, and **GitHub Actions**.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 
-## Tech Stack
+A hands-on **DevOps & CI/CD Portfolio** demonstrating containerized Python/Flask web application delivery using **Docker**, **Jenkins**, and **GitHub Actions**.
 
-- **Backend:** Python, Flask (`app.py`, `requirements.txt`)
-- **Frontend:** HTML / Jinja2 (`templates/`, portfolio pages)
-- **Containerization:** Docker (`Dockerfile`)
-- **CI/CD:** Jenkins (`Jenkinsfile`) & GitHub Actions (`.github/`)
+## Architecture & Pipeline
+- **Application Layer:** Python Flask backend (`app.py`, `requirements.txt`) serving HTML/Jinja2 templates (`templates/`).
+- **Containerization:** `Dockerfile` packaging the Flask service for reproducible local and cloud deployments.
+- **CI/CD Automation:**
+  - `Jenkinsfile` — Declarative Jenkins pipeline for build, test, and container stages.
+  - `.github/` — GitHub Actions workflows for automated repository CI checks.
+
+## Repository Structure
+```text
+devops-lab-portfolio/
+├── .github/             # GitHub Actions CI/CD workflows
+├── templates/           # Flask HTML templates
+├── app.py               # Flask application entrypoint
+├── Dockerfile           # Container image definition
+├── Jenkinsfile          # Jenkins CI/CD pipeline
+├── requirements.txt     # Python dependencies
+└── index.html           # Static portfolio landing page
+```
 
 ## Getting Started
 
